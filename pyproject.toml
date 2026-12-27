@@ -32,8 +32,8 @@ dev = ["pytest>=7.0"]
 
 [project.urls]
 Homepage = "https://defences.ai"
-Repository = "https://github.com/defences-ai/nexus-ledger"
-Issues = "https://github.com/defences-ai/nexus-ledger/issues"
+Repository = "https://github.com/Defencesai/nexus-ledger"
+Issues = "https://github.com/Defencesai/nexus-ledger/issues"
 
 [project.scripts]
 nexus-ledger = "nexus_ledger.cli:main"
